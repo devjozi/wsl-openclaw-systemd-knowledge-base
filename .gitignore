@@ -1,0 +1,7 @@
+*.zip
+*.7z
+*.log
+*.tmp
+Thumbs.db
+private/
+*.bundle
